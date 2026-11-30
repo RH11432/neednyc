@@ -6,17 +6,20 @@
 <title>Sign in · NeedNYC</title>
 <style>
   :root {
-    --bg: #0f1221;
-    --card: #181c30;
-    --card-2: #1f2440;
-    --text: #eef1fb;
-    --muted: #9aa3c7;
+    --bg: #fbf8f4;
+    --card: #ffffff;
+    --card-2: #fafbff;
+    --text: #1a1f36;
+    --muted: #5b6382;
     --brand: #4f7cff;
     --brand-2: #6a5cff;
-    --line: #2a3050;
-    --ok: #2ecc71;
+    --line: #dde2ef;
+    --ok: #1e9e55;
     --warn: #f1c40f;
     --radius: 14px;
+    --surface: #ffffff;
+    --surface-2: #eef1f8;
+    --err: #d93838;
   }
   * { box-sizing: border-box; }
   body {
@@ -25,8 +28,8 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     color: var(--text);
     background:
-      radial-gradient(1200px 600px at 80% -10%, rgba(106,92,255,.25), transparent 60%),
-      radial-gradient(1000px 500px at -10% 110%, rgba(79,124,255,.20), transparent 60%),
+      radial-gradient(1200px 600px at 80% -10%, rgba(106,92,255,.12), transparent 60%),
+      radial-gradient(1000px 500px at -10% 110%, rgba(79,124,255,.10), transparent 60%),
       var(--bg);
     display: flex;
     flex-direction: column;
@@ -34,7 +37,7 @@
 
   /* Disclaimer banner */
   .disclaimer {
-    background: #11152a;
+    background: var(--surface-2);
     border-bottom: 1px solid var(--line);
     color: var(--muted);
     font-size: 13px;
@@ -59,7 +62,7 @@
     border: 1px solid var(--line);
     border-radius: var(--radius);
     padding: 28px;
-    box-shadow: 0 20px 60px rgba(0,0,0,.45);
+    box-shadow: 0 20px 50px rgba(26,31,54,.10);
   }
 
   .brand {
@@ -84,7 +87,7 @@
     padding: 12px 14px;
     border-radius: 10px;
     border: 1px solid var(--line);
-    background: #0f1430;
+    background: var(--surface);
     color: var(--text);
     font-size: 15px;
     outline: none;
@@ -109,7 +112,7 @@
   .btn-primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; }
   .btn-primary:hover { filter: brightness(1.07); }
   .btn-ghost {
-    background: #0f1430;
+    background: var(--surface);
     color: var(--text);
     border: 1px solid var(--line);
     margin-top: 10px;
@@ -129,7 +132,7 @@
     border: 1px solid var(--line);
     border-radius: 12px;
     padding: 16px;
-    background: #0f1430;
+    background: var(--card-2);
     margin-top: 4px;
   }
   .verify h3 { margin: 0 0 6px; font-size: 15px; }
@@ -140,13 +143,13 @@
   .chip {
     font-size: 12px; color: var(--muted);
     border: 1px solid var(--line); border-radius: 999px;
-    padding: 5px 10px; background: #11152a;
+    padding: 5px 10px; background: var(--surface-2);
   }
   .status {
     font-size: 13px; margin-top: 10px; min-height: 18px;
   }
   .status.ok { color: var(--ok); }
-  .status.err { color: #ff6b6b; }
+  .status.err { color: var(--err); }
 
   .note {
     font-size: 12px; color: var(--muted); line-height: 1.5;
